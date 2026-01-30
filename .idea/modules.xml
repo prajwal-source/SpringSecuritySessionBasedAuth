@@ -2,7 +2,11 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+<<<<<<< HEAD
       <module fileurl="file://$PROJECT_DIR$/.idea/Security_practice_2.iml" filepath="$PROJECT_DIR$/.idea/Security_practice_2.iml" />
+=======
+      <module fileurl="file://$PROJECT_DIR$/.idea/Security_Practice.iml" filepath="$PROJECT_DIR$/.idea/Security_Practice.iml" />
+>>>>>>> 8366317726ffccdbd021c1a3dd0c9def48215fb0
     </modules>
   </component>
 </project>
